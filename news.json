@@ -1,12 +1,19 @@
 {
-  "actualizado": "2026-11-27T19:50:42+00:00",
+  "actualizado": "2026-11-28T18:43:50+00:00",
   "items": [
     {
-      "titulo": "Review: A Hitchcock-Style Argentine Thriller",
-      "resumen": "Wild Tales is a delicious revenge fantasy with a cynical political subtext.",
+      "titulo": "A Pivotal Moment Appears in the Ukraine War",
+      "resumen": "What difference would two tiny words make to a diplomatic statement? A lot, it seems. A joint statement by President Donald Trump and the visiting NATO Secretary General Mark Rutte issued following their Wednesday night…",
+      "fuente": "Ron Paul Institute",
+      "url": "https://ronpaulinstitute.org/a-pivotal-moment-appears-in-the-ukraine-war/",
+      "fecha": "2026-11-28"
+    },
+    {
+      "titulo": "Adam Smith's Simple Formula Explains Argentina's Rise, Fall, and Comeback",
+      "resumen": "Javier Milei is embracing Smith's advice of \"peace, easy taxes, and a tolerable administration of justice.\"",
       "fuente": "Reason",
-      "url": "https://reason.com/2026/11/27/wild-tales/",
-      "fecha": "2026-11-27"
+      "url": "https://reason.com/2026/11/28/a-peaceful-easy-and-tolerable-argentina/",
+      "fecha": "2026-11-28"
     },
     {
       "titulo": "Inquiry Shows Israel Lied About Key UN Aid Agency, and the West Colluded in Those Lies",
@@ -14,13 +21,6 @@
       "fuente": "Antiwar.com",
       "url": "https://original.antiwar.com/cook/2026/11/26/inquiry-shows-israel-lied-about-key-un-aid-agency-and-the-west-colluded-in-those-lies/?utm_source=rss&utm_medium=rss&utm_campaign=inquiry-shows-israel-lied-about-key-un-aid-agency-and-the-west-colluded-in-those-lies",
       "fecha": "2026-11-27"
-    },
-    {
-      "titulo": "The Military-Industrial Complex, By the Numbers",
-      "resumen": "One of the most enduring assumptions of modern finance is that investors should not be able to consistently earn above-market, risk-adjusted returns. While exceptions are possible, one of the least surprising is to be…",
-      "fuente": "Libertarian Institute",
-      "url": "https://libertarianinstitute.org/articles/the-military-industrial-complex-by-the-numbers/?utm_source=rss&utm_medium=rss&utm_campaign=the-military-industrial-complex-by-the-numbers",
-      "fecha": "2026-11-26"
     }
   ]
 }
